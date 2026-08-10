@@ -1,0 +1,157 @@
+{
+  "updatedAt": "2026-08-10T00:00:00.000Z",
+  "app": {
+    "title": "Moto Refacciones MX",
+    "subtitle": "Refacciones, servicio y apartado para tu motocicleta",
+    "phone": "771 215 4080",
+    "logo": "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?auto=format&fit=crop&w=400&q=80",
+    "hero": "https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=1600&q=80"
+  },
+  "products": [
+    {
+      "id": "balatas",
+      "name": "Balatas delanteras",
+      "spokenName": "balatas delanteras",
+      "aliases": ["balatas", "pastillas de freno", "frenos", "balata"],
+      "price": 499,
+      "stock": 18,
+      "category": "Frenos",
+      "image": "https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=900&q=80",
+      "compatibility": "Motos urbanas de 125 a 250 centímetros cúbicos; confirma modelo antes de instalar.",
+      "description": "Compuesto semimetálico, frenado estable y buena resistencia al calor.",
+      "sku": "FRE-BAL-125"
+    },
+    {
+      "id": "transmision",
+      "name": "Kit de transmisión",
+      "spokenName": "kit de transmisión",
+      "aliases": ["transmisión", "kit de transmisión", "cadena y sprockets", "sprockets"],
+      "price": 1450,
+      "stock": 8,
+      "category": "Transmisión",
+      "image": "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?auto=format&fit=crop&w=900&q=80",
+      "compatibility": "Modelos de trabajo y urbanos de 125 a 200 centímetros cúbicos.",
+      "description": "Incluye cadena reforzada, piñón delantero y corona trasera.",
+      "sku": "TRA-KIT-428"
+    },
+    {
+      "id": "bujia",
+      "name": "Bujía de iridio",
+      "spokenName": "bujía de iridio",
+      "aliases": ["bujía", "bujía iridium", "bujía de iridio", "bujias"],
+      "price": 320,
+      "stock": 24,
+      "category": "Encendido",
+      "image": "https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=900&q=80",
+      "compatibility": "Compatible según cuerda y rango térmico del fabricante.",
+      "description": "Mejora el encendido en frío y ofrece una vida útil prolongada.",
+      "sku": "ENC-BUJ-IRI"
+    },
+    {
+      "id": "filtro_aceite",
+      "name": "Filtro de aceite",
+      "spokenName": "filtro de aceite",
+      "aliases": ["filtro", "filtro de aceite", "filtro para aceite"],
+      "price": 230,
+      "stock": 15,
+      "category": "Motor",
+      "image": "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?auto=format&fit=crop&w=900&q=80",
+      "compatibility": "Disponible para Honda, Yamaha, Suzuki, Kawasaki e Italika.",
+      "description": "Filtración de partículas y flujo estable para proteger el motor.",
+      "sku": "MOT-FIL-001"
+    },
+    {
+      "id": "aceite_4t",
+      "name": "Aceite 4T 10W-40",
+      "spokenName": "aceite cuatro tiempos",
+      "aliases": ["aceite", "aceite 4t", "aceite cuatro tiempos", "diez w cuarenta"],
+      "price": 290,
+      "stock": 30,
+      "category": "Lubricantes",
+      "image": "https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=900&q=80",
+      "compatibility": "Motocicletas de cuatro tiempos que especifiquen viscosidad 10W-40.",
+      "description": "Lubricante semisintético para uso urbano y recorridos prolongados.",
+      "sku": "LUB-4T-1040"
+    },
+    {
+      "id": "bateria",
+      "name": "Batería AGM",
+      "spokenName": "batería AGM",
+      "aliases": ["batería", "bateria agm", "acumulador", "pila para moto"],
+      "price": 1150,
+      "stock": 7,
+      "category": "Eléctrico",
+      "image": "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?auto=format&fit=crop&w=900&q=80",
+      "compatibility": "Verifica voltaje, amperaje, medidas y posición de terminales.",
+      "description": "Batería sellada de doce voltios, libre de mantenimiento.",
+      "sku": "ELE-BAT-AGM"
+    },
+    {
+      "id": "cadena",
+      "name": "Cadena reforzada 428H",
+      "spokenName": "cadena reforzada",
+      "aliases": ["cadena", "cadena reforzada", "cadena 428", "cadena de moto"],
+      "price": 890,
+      "stock": 12,
+      "category": "Transmisión",
+      "image": "https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=900&q=80",
+      "compatibility": "Para motocicletas que utilicen paso 428; requiere ajuste de longitud.",
+      "description": "Cadena reforzada para trabajo diario con ciento treinta eslabones.",
+      "sku": "TRA-CAD-428H"
+    },
+    {
+      "id": "espejos",
+      "name": "Espejos universales",
+      "spokenName": "espejos universales",
+      "aliases": ["espejos", "retrovisores", "espejo", "espejos universales"],
+      "price": 650,
+      "stock": 10,
+      "category": "Accesorios",
+      "image": "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?auto=format&fit=crop&w=900&q=80",
+      "compatibility": "Rosca universal de diez milímetros con adaptadores incluidos.",
+      "description": "Par de espejos negros con ajuste angular y brazo reforzado.",
+      "sku": "ACC-ESP-010"
+    }
+  ],
+  "stores": [
+    {
+      "id": "huejutla",
+      "name": "Sucursal Huejutla Centro",
+      "shortName": "Huejutla",
+      "aliases": ["huejutla", "centro", "huejutla centro"],
+      "address": "Avenida México 85, colonia Centro, Huejutla de Reyes, Hidalgo",
+      "phone": "771 215 4080",
+      "hours": "Lunes a sábado de 9 de la mañana a 7 de la noche",
+      "services": "Venta, apartado, instalación rápida y diagnóstico eléctrico",
+      "image": "https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": "pachuca",
+      "name": "Sucursal Pachuca Norte",
+      "shortName": "Pachuca",
+      "aliases": ["pachuca", "pachuca norte", "norte"],
+      "address": "Boulevard Colosio 602, colonia El Palmar, Pachuca de Soto, Hidalgo",
+      "phone": "771 718 2235",
+      "hours": "Lunes a sábado de 9 de la mañana a 8 de la noche y domingo de 10 a 3",
+      "services": "Venta, instalación, servicio preventivo y entrega en tienda",
+      "image": "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": "tampico",
+      "name": "Sucursal Tampico Centro",
+      "shortName": "Tampico",
+      "aliases": ["tampico", "tampico centro"],
+      "address": "Avenida Hidalgo 1140, zona Centro, Tampico, Tamaulipas",
+      "phone": "833 214 9062",
+      "hours": "Lunes a sábado de 9 de la mañana a 7 de la noche",
+      "services": "Venta, apartado, cambio de aceite y ajuste de transmisión",
+      "image": "https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=900&q=80"
+    }
+  ],
+  "services": [
+    { "id": "instalacion", "name": "Instalación rápida", "description": "Colocación de balatas, batería, bujía, espejos y filtros.", "priceText": "Desde $150 MXN" },
+    { "id": "cambio_aceite", "name": "Cambio de aceite", "description": "Aceite, revisión de nivel y diagnóstico visual de fugas.", "priceText": "Desde $390 MXN" },
+    { "id": "transmision", "name": "Ajuste de transmisión", "description": "Tensión, lubricación y revisión de cadena y sprockets.", "priceText": "Desde $250 MXN" },
+    { "id": "diagnostico", "name": "Diagnóstico eléctrico", "description": "Prueba de batería, carga, luces y sistema de arranque.", "priceText": "Desde $200 MXN" }
+  ]
+}

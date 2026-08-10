@@ -1,0 +1,14 @@
+{
+  "name": "moto-refacciones-api-render",
+  "version": "1.0.0",
+  "description": "API REST de catálogo para la Skill Moto Refacciones MX",
+  "main": "server.js",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/api.test.js"
+  }
+}
